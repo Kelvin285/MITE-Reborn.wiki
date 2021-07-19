@@ -1,7 +1,10 @@
 # Welcome to the MITE-Reborn wiki!
 
-## One does not simply walk into the mountains, and mine iron ore with a stone pickaxe
-### (Avernite, Creator of the original MITE mod for MC 1.6.4)
+### **One does not simply walk into the mountains, and mine iron ore with a stone pickaxe.
+### (Avernite, Creator of the original MITE mod for MC 1.6.4)**
+
+
+***
 
 Link to the original mod:
 https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1294284-minecraft-is-too-easy-mite-mod
